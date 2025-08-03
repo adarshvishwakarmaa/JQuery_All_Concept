@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two div</title>
+    <!-- <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script> -->
+</head>
+<body>
+    <div class="one">
+        <h2>This is Box one</h2>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quas reprehenderit earum perferendis debitis, eius laborum in neque ipsa voluptatum quidem.</p>
+    </div>
+
+    <div class="two">
+        <h2>This is Box Two</h2>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quas reprehenderit earum perferendis debitis, eius laborum in neque ipsa voluptatum quidem.</p>
+    </div>
+
+    <script src="js/jquery.js"></script>
+    <script>
+        $(document).ready(function(){
+           var o =  $(".one").html();
+           console.log(o);
+           
+           var t = $(".two").html();
+           console.log(t);
+           
+        })
+    </script>
+
+
+
+
+    <style>
+        .one{
+            height: 100px;
+            width: 500px;
+            background-color: aqua;
+        }
+        .two{
+            height: 100px;
+            width:500px ;
+            background-color: blue;
+            
+        }
+    </style>
+    
+</body>
+</html>

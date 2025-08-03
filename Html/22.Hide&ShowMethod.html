@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hide and Show Method</title>
+</head>
+<body>
+    <div id="box">
+        <h2>This is Jqurey Hide and Show Method</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima harum rerum, dignissimos culpa sunt explicabo mollitia nam odio consequatur ipsam.</p>
+    </div>
+    <button id="hidebtn">Hide</button>
+    <button id="showbtn">Show</button>
+     <button id="togglebtn">Toggle</button>
+    <style>
+        #box{
+            padding: 10px;
+            border: 2px solid black;
+            background-color: aquamarine;
+        }
+    </style>
+    <script src="../js/jquery.js"></script>
+    <script>
+        $(document).ready(function () { 
+            $("#hidebtn").click(function () { 
+            //    $("#box").hide("slow")
+              $("#box").hide(4000)
+            
+            });
+
+            $("#showbtn").click(function () { 
+            //    $("#box").show("fast")
+                 $("#box").show(1000)
+            });
+
+            $("#togglebtn").click(function () { 
+            //    $("#box").show("fast")
+                 $("#box").toggle(1000)
+            })
+
+        })
+    </script>
+</body>
+</html>

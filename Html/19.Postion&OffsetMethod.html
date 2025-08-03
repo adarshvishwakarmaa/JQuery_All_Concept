@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position and offset Method</title>
+</head>
+<body>
+    <h1>This is Position and offset Method</h1>
+    <!-- <div class="parent">
+        
+    </div> -->
+    <div class="main">
+        <h2>This is simple box</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aut, quia reiciendis iste dolorum temporibus adipisci eaque corrupti! Ratione, sint vitae.</p>
+        
+    </div>
+    <button id="postionbtn">Postion</button>
+    <button id="offsetbtn">Offset</button>
+    <style>
+        /* .parent{
+            background-color: aqua;
+            padding: 100px;
+        } */
+        .main{
+            border: 3px solid black;
+            padding: 50px;
+            background-color: aqua;
+        } 
+        .main  p{
+      
+            font-size: 25px;
+            overflow: hidden;     
+        }
+    </style>
+    <script src="../js/jquery.js"></script>
+    <script>
+        $(document).ready(function () { 
+            //Postion
+            $("#postionbtn").click(function () {  
+            console.log($(".main h2").position());  
+            });
+
+            //off method
+             $("#offsetbtn").click(function () {  
+            console.log($(".main h2").offset());  
+            });
+        })
+    </script>
+</body>
+</html>

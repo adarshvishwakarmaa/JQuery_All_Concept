@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wrap  and UnWarap</title>
+</head>
+<body>
+    <h1>This is Wrap  and UnWrap method : Jqurey</h1>
+    <div id="testing">
+        <h1>This is testing</h1>
+        <p>Lorem ipsum dolor sit Lorem ipsum dolor sit amet. amet.</p>
+       
+    </div> <br>
+    <button id="warp">Wrap</button>
+    <button id="unwarp">UnWrap</button>
+    <style>
+        #testing{
+            padding: 20px;
+            border: 1px solid orangered;
+            background-color: gold;
+        }
+    </style>
+    <script src="../js/jquery.js"></script>
+   
+    <script>
+        $(document).ready(function () { 
+            $("#warp").click(function () {  
+                $("#testing p").wrap("<h2></h2>")
+            })
+            $("#unwarp").click(function () {  
+                $("#testing p").unwrap()
+            })
+         })
+    </script>
+
+  
+</body>
+</html>

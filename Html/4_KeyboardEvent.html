@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyboard Event</title>
+</head>
+<body>
+    <div id="box" class="mouse">
+        <h1>This is Mouse Event</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Expedita cum totam dolorem inventore sapiente consectetur accusantium itaque! Fugiat, saepe voluptate cupiditate hic quaerat reprehenderit error officia reiciendis at. Sequi, pariatur?</p>
+    </div>
+    <script src="../js/jquery.js"></script>
+    <script>
+        $(document).ready(function(){
+            $('body').keypress(function(){
+                $(this).css('background-color','blue')
+            })
+
+            $('body').keydown(function(){ //keypress and keydown are same
+                $(this).css('background-color','yellow')
+            })
+
+            $('body').keyup(function(){
+                $(this).css('background-color','pink')
+            })
+        })
+    </script>
+    <style>
+        .mouse{
+            border: 3px solid goldenrod;
+            padding: 20px;
+            font-size:20px;
+            background-color: antiquewhite;
+            color: white;
+        }
+    </style>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css Class Method</title>
+</head>
+<body>
+    <div id="container">
+        <h1>Css Class Method</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, facere itaque voluptates rem cum vero eius ducimus eos laudantium fuga!</p>
+    </div><br>
+    <button id="add">Add Class</button>  
+    <button id="remove">Remove Class</button>
+    <button id="toggles">Toggle Class</button>
+    <script src="../js/jquery.js"></script>
+    <script>
+        //1.Addclass
+        $(document).ready(function () {  
+           $('#add').click(function () { 
+            $('#container').addClass('one')
+            $('#container, h1').addClass('second')
+            })
+        })
+         
+        //2.Removeclass
+        $(document).ready(function () {  
+           $('#remove').click(function () { 
+            $('#container').removeClass('one')
+            })
+        })
+
+        //3.Removeclass
+        $(document).ready(function () {  
+           $('#toggles').click(function () { 
+            $('#container').toggleClass('one')
+            })
+        })
+    </script>
+    <style>
+        #container{
+            border: 2px solid black;
+            color: gold;
+            font-size: larger;
+        }
+
+        .one{
+            background-color: blue;
+        }
+
+        /* .second{
+            background-color: brown;
+        } */
+
+
+    </style>
+</body>
+</html>

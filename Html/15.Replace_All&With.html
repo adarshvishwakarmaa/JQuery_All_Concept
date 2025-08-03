@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Replace with and All</title>
+</head>
+<body>
+    <h1>This is Repacle all and with method : Jqurey</h1>
+    <div id="testing">
+        <h1>This is testing</h1>
+        <p>Lorem ipsum dolor sit <span>Lorem ipsum dolor sit amet.</span>, amet.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident, hic?</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Molestiae ex labore minus quisquam non. Commodi, eos? Optio sapiente veritatis iste.</p>
+    </div> <br>
+    <button id="replacewith">ReplaceWith</button>
+     <button id="replaceall">ReplaceAll</button>
+    <style>
+        #testing{
+            padding: 20px;
+            border: 1px solid orangered;
+            background-color: gold;
+        }
+    </style>
+    <script src="../js/jquery.js"></script>
+    <!-- replace all -->
+    <script>
+        $(document).ready(function () { 
+          $("#replacewith").click(function () { 
+            $("#testing p:first").replaceWith("<h6>This is lakhan</h6>")
+                $("#testing p:nth-child(3)").replaceWith("<h6>This is Ram</h6>")
+
+           })
+        })
+    </script>
+
+    <script>
+        $(document).ready(function () { 
+          $("#replaceall").click(function () { 
+            $("<h1>Oye Indori</h1>").replaceAll("#testing p")
+            
+           })
+        })
+    </script>
+</body>
+</html>

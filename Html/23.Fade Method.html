@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fade Methods</title>
+</head>
+<body>
+    <div id="box">
+        <h2>This is Jqurey Fade  Method</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima harum rerum, dignissimos culpa sunt explicabo mollitia nam odio consequatur ipsam.</p>
+    </div>
+    <br>
+    <button id="inbtn">FadeIn</button>
+    <button id="outbtn">FadeOut</button>
+    <button id="fadetobtn">FadeTo</button>
+     <button id="togglebtn">FadeToggle</button>
+    <style>
+        #box{
+            padding: 10px;
+            border: 2px solid black;
+            background-color: aquamarine;
+        }
+    </style>
+    <script src="../js/jquery.js"></script>
+    <script>
+        $(document).ready(function () { 
+          $('#inbtn').click(function () { 
+            $('#box').fadeIn(3000,function () {
+                console.log("Fadein apply success"); 
+              })
+           });
+
+            $('#outbtn').click(function () { 
+            $('#box').fadeOut(2000,function () {
+                console.log("Fadeout apply success"); 
+              })
+           });
+
+            $('#togglebtn').click(function () { 
+            $('#box').fadeToggle(1000,function () {
+                console.log("ToggleFade apply success"); 
+              })
+           })
+
+            $('#fadetobtn').click(function () { 
+            $('#box').fadeTo(2000,0.3)
+           })
+        })
+    </script>
+</body>
+</html>

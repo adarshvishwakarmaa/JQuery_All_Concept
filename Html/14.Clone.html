@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clone</title>
+</head>
+<body>
+    <h2>This is Clone Method: JQurey</h2>
+    <div id="test">
+        <h1>This is Testbox</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facere quo tempora optio nihil eius minus qui quasi dolorum soluta neque?</p>
+    </div>
+
+    <div id="test2">
+        <h1>This is Anthore Div Test 2</h1>
+        
+    </div> <br>
+    <button id="clones">Clone</button>
+    <style>
+        #test{
+            border: 3px solid cyan;
+            padding: 10px;
+        }
+
+        #test2{
+            border: 3px solid goldenrod;
+            margin-top: 30px;
+            padding: 20px;
+        }
+
+    </style>
+    <script src="../js/jquery.js"></script>
+    <script>
+       $(document).ready(function () { 
+        $("#clones").click(function () { 
+            $("#test h1").clone().prependTo("#test2")
+            $("#test p").clone().appendTo("#test2")
+         })
+        })
+    </script>
+</body>
+</html>

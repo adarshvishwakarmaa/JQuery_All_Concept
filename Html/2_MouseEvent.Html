@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MouseEvent</title>
+</head>
+<body>
+    <div id="box" class="mouse">
+        <h1>This is Mouse Event</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Expedita cum totam dolorem inventore sapiente consectetur accusantium itaque! Fugiat, saepe voluptate cupiditate hic quaerat reprehenderit error officia reiciendis at. Sequi, pariatur?</p>
+    </div>
+    <script src="js/jquery.js"></script>
+
+    <!-- // 1.this is change bg color when click -->
+    <script>
+        $(document).ready(function(){
+            $("#box").click(function(){
+               $("#box").css('background-color','pink' );
+            })
+        })
+    </script>
+
+    <!-- // 2.this is change bg color when dbl click -->
+    <script>
+        $(document).ready(function(){
+            $("#box").dblclick(function(){
+                
+               $("#box").css('background-color','cyan' );
+            })
+        })
+    </script>
+
+    <!-- // 3.this is change bg color when right click -->
+    <script>
+        $(document).ready(function(){
+            $("#box").contextmenu(function(){
+                
+               $("#box").css('background-color','yellow' );
+            })
+        })
+    </script>
+
+       <!-- // 4.this is change bg color when mouse enter -->
+    <script>
+        $(document).ready(function(){
+            $("#box").mouseenter(function(){
+                
+               $("#box").css('background-color','black' );
+            })
+        })
+    </script>
+
+      </script>
+
+       <!-- // 5.this is change bg color when mouse enter -->
+    <script>
+        $(document).ready(function(){
+            $("#box").mouseleave(function(){
+                
+               $("#box").css('background-color','red' );
+            })
+        })
+    </script>
+
+    <!-- // 6.this  show html of box id -->
+    <script>
+        $(document).ready(function(){
+            $("#box").click(function(){
+                var b = $("#box").html();
+                console.log(b);  
+            })
+        })
+    </script>
+
+    <style>
+        .mouse{
+            border: 3px solid goldenrod;
+            padding: 20px;
+            font-size:20px;
+            background-color: antiquewhite;
+            color: white;
+        }
+    </style>
+    
+</body>
+</html>

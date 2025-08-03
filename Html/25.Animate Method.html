@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation Method</title>
+</head>
+<body>
+    <h1>Animation in JQurey</h1>
+    <div class="box">
+        <h1>Namastry India</h1>
+    </div> <br>
+    <button class="anibtn">Animate</button>
+
+    <style>
+        .box{
+            padding: 10px;
+            background-color: aqua;
+            height:50%;
+            width: 20%;
+            position: relative;
+
+        }
+    </style>
+    <script src="../js/jquery.js"></script>
+    <script>
+        $(document).ready(function () { 
+            $('.anibtn').click(function () {  
+                $('.box').animate({
+                    left:'200px',
+                    width:'+ 50%',
+                    fontSize:"30px",
+                    borderWidth:'10px'
+                })
+            })
+         })
+    </script>
+</body>
+</html>

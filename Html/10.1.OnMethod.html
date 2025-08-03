@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnMethod</title>
+</head>
+<body>
+    <div id="box">
+        <h1>This is Mouse Event</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Expedita cum totam dolorem inventore sapiente consectetur accusantium itaque! Fugiat, saepe voluptate cupiditate hic quaerat reprehenderit error officia reiciendis at. Sequi, pariatur?</p>
+    </div>
+    <button>Remove</button>
+    <script src="../js/jquery.js"></script>
+    <script>
+        $(document).ready(function () { 
+            $("#box").on({
+                "click":function () { 
+                   $(this).css("background","pink")
+                },
+                'mouseover':function () { 
+                    $(this).css("background","yellow")
+                
+                },
+                'mouseout':function(){
+                    $(this).css("background","cyan")
+                },   
+            });
+
+            //off method used
+            $("button").click(function () { 
+                $('#box').off("mouseover mouseout")
+            })
+         })
+    </script>
+    <!-- <script>
+        $(document).ready(function () { 
+           $("#box").on("mouseover mouseout", function () { 
+            $(this).toggleClass("togle")
+            })
+        })
+    </script> -->
+    <style>
+        #box{
+            border: 3px solid goldenrod;
+            padding: 20px;
+            font-size:20px;
+            color: black;
+        }
+        .togle{
+            background-color: aqua;
+        }
+    </style>
+</body>
+</html>

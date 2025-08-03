@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slide Methods</title>
+</head>
+<body>
+    <div id="box">
+        <h2>This is Jqurey Slide  Method</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima harum rerum, dignissimos culpa sunt explicabo mollitia nam odio consequatur ipsam.</p>
+    </div>
+    <br>
+    <button id="upbtn">SideUp</button>
+    <button id="downbtn">SideDown</button>
+    <button id="togglebtn">SideToggle</button>
+    <style>
+        #box{
+            padding: 10px;
+            border: 2px solid black;
+            background-color: aquamarine;
+        }
+    </style>
+    <script src="../js/jquery.js"></script>
+    <script>
+        $(document).ready(function () { 
+            $("#upbtn").click(function () { 
+                $("#box").slideUp()
+            });
+
+            $("#downbtn").click(function () { 
+                $("#box").slideDown()
+            });
+
+            $("#togglebtn").click(function () { 
+                $("#box").slideToggle()
+            });
+         })
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selector</title>
+</head>
+<body>
+    <h1>Selector:JQurey</h1>
+    <div id="one" class="two">
+        <h2>This is Id and Class Selector</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat delectus nam eos quidem, sapiente corrupti.</p>
+    </div>
+
+    <ul id="list">
+        <li>lion</li>
+        <li id="ti">Tiger</li>
+        <li>Monkey</li>
+        <li>Panda</li>
+        <li id="co">Cow</li>
+        <li>Wolf</li>
+    </ul>
+    <script src="../js/jquery.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("*").css("border","5px solid red" );
+        })
+    </script>
+
+    <style>
+        .two{
+            padding: 10px;
+            border: 2px solid cadetblue;
+            background-color: black;
+            color: goldenrod;
+        }
+    </style>
+</body>
+</html>

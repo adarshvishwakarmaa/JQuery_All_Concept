@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HasClasss Method</title>
+</head>
+<body>
+    <h2>Has Class Method</h2>
+    <div id="box" class="box1">
+        <h1>This is JQurey Has Method</h1>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Numquam perspiciatis quis nisi atque, unde, deserunt minus sint quos dolorum voluptate mollitia! Debitis provident illo iusto, aperiam soluta quae dolore maxime nostrum nihil numquam qui cupiditate maiores ullam itaque, autem ratione. Debitis sit dolorem explicabo, porro obcaecati repellendus voluptates velit odio aut voluptate accusantium enim consequatur possimus ipsa minus impedit necessitatibus labore quas dicta mollitia atque sequi tempora? A rerum reiciendis alias provident similique natus, temporibus ipsum laudantium quos molestias harum unde nihil quas animi magni, enim vitae inventore? Provident totam aperiam laborum iste repellat nam non, nihil nostrum illum cupiditate?</p>
+    </div>
+    <button class="hasbtn">HasClass</button>
+    <style>
+        #box{
+            padding: 20px;
+            border: 3px solid gold;
+            background: goldenrod;
+        }
+    </style>
+    <script src="../js/jquery.js"></script>
+    <script>
+        $(document).ready(function () { 
+            $(".hasbtn").click(function(){
+                console.log($("#box").hasClass("box1"));
+                
+            })
+         })
+    </script>
+</body>
+</html>

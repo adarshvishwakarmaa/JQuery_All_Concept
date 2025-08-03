@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SetMethod</title>
+</head>
+<body>
+     <h1>Get Method in JQurey</h1>
+    <div class="container" id="con">
+        <h1>This is Testbox Set Method</h1>
+        <p>Lorem, ipsum dolor sit  amet consectetur adipisicing elit. <span>my name is lakhan</span> Iusto natus quas commodi, magnam distinctio ut dolorum nam rerum alias reprehenderit!</p>
+    </div>
+    <br>
+    <button class="myset">Set</button>
+    <script src="../js/jquery.js"></script>
+    <script>
+        $(document).ready(function () { 
+            $('.myset').click(function () { 
+                $('.container h1').text('This is Set Method Are Executed')
+                $('.container p').text('this is Set Method')
+                $('.container h1').html('My name is <b>Lakhan</b>')
+                //
+                $('.container h1').attr('id','pink')
+             })
+         })
+    </script>
+     <style>
+        .container{
+            border: 3px solid rgb(55, 29, 223);
+            padding: 10px;
+            background-color: rgb(28, 135, 159);
+        }
+        p{
+            font-size: 20px;
+        }
+
+        #pink{
+            color: pink;
+        }
+
+
+        .myset{
+            padding: 5px;
+        }
+    </style>
+    
+</body>
+</html>
